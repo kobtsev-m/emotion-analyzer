@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/Emotion-Analyzer/static/css/main.8e6fd9bb.css",
-    "main.js": "/Emotion-Analyzer/static/js/main.7f40a5ea.js",
-    "static/js/787.f8136847.chunk.js": "/Emotion-Analyzer/static/js/787.f8136847.chunk.js",
-    "static/media/image-q.cjs": "/Emotion-Analyzer/static/media/image-q.b0256d32a181944cff59.cjs",
-    "index.html": "/Emotion-Analyzer/index.html",
-    "main.8e6fd9bb.css.map": "/Emotion-Analyzer/static/css/main.8e6fd9bb.css.map",
-    "main.7f40a5ea.js.map": "/Emotion-Analyzer/static/js/main.7f40a5ea.js.map",
-    "787.f8136847.chunk.js.map": "/Emotion-Analyzer/static/js/787.f8136847.chunk.js.map"
+    "main.css": "/emotion-analyzer/static/css/main.8e6fd9bb.css",
+    "main.js": "/emotion-analyzer/static/js/main.7f40a5ea.js",
+    "static/js/787.f8136847.chunk.js": "/emotion-analyzer/static/js/787.f8136847.chunk.js",
+    "static/media/image-q.cjs": "/emotion-analyzer/static/media/image-q.b0256d32a181944cff59.cjs",
+    "index.html": "/emotion-analyzer/index.html",
+    "main.8e6fd9bb.css.map": "/emotion-analyzer/static/css/main.8e6fd9bb.css.map",
+    "main.7f40a5ea.js.map": "/emotion-analyzer/static/js/main.7f40a5ea.js.map",
+    "787.f8136847.chunk.js.map": "/emotion-analyzer/static/js/787.f8136847.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.8e6fd9bb.css",
