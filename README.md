@@ -2,7 +2,7 @@
 
 Real-time emotion recognition from a webcam, running entirely in the browser.
 
-**Live demo:** https://kobtsev-m.github.io/Emotion-Analyzer
+**Live demo:** https://kobtsev-m.github.io/emotion-analyzer
 
 ## How it works
 1. OpenCV.js (Haar cascade) finds the face in each webcam frame

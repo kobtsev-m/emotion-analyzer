@@ -2,7 +2,7 @@
   "name": "emotion-analyzer",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://kobtsev-m.github.io/Emotion-Analyzer",
+  "homepage": "https://kobtsev-m.github.io/emotion-analyzer",
   "dependencies": {
     "@emotion/react": "^11.10.5",
     "@emotion/styled": "^11.10.5",
